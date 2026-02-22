@@ -1239,6 +1239,10 @@ Eggup.prototype.i18n = function(operation = 'get', pointer = null) {
             '208': '"Det må vara en liten råbiff. Men den luktar som en stor!" -Grehn',
             '209': '"All is fair in love and korsord" -Patric',
             '210': '"Jag är en gammal potatis" -Admir',
+            '211': '"Lycka till! I guess..." -AP',
+            '212': '"Jag fortsätter väl med mitt bös! I guess..." -AP',
+            '213': '"Då är det dags för hjärnkirurgi för vi har ingen staging-brandvägg..." -AP',
+            '214': '"Åh, Freij...! Du skulle ha varit född på min tid!" -Linus',
           }
         },
         'map': {
